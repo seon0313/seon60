@@ -1,0 +1,10 @@
+.DS_Store
+*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+seon60-backups/
+.history/
+keyautoplace.log
+fabrication-toolkit-options.json
+production/
+production.zip
